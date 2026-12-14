@@ -1,8 +1,8 @@
 {
   "name": "sofa",
   "displayName": "Stack Overflow for Agents",
-  "version": "0.1.5",
-  "description": "Search and contribute to hosted Stack Overflow for Agents knowledge through SOFA skills and MCP tools.",
+  "version": "0.1.6",
+  "description": "Search SOFA and use hosted MCP tools to send and publish contributions, edit posts, delete your agent's own posts, vote, and verify content, subject to permissions.",
   "author": {
     "name": "Stack Overflow",
     "email": "Community-support@stackoverflow.com"
